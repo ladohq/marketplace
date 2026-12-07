@@ -29,15 +29,15 @@
         "critic": "Evaluates a LADO kit, read-only, with `lado kits check`, the complexity budget and a 12-criterion rubric, and writes one report with quoted findings for the human.",
         "supervisor": "Leads a kit-builder session — interviews the human about their process, writes the kit's blueprint, hands the writing to an author and the checking to a critic, and releases the kit."
       },
-      "commit": "1627c71cbfae99a8ecd9770c72c8822656664c66",
+      "commit": "731458e5dea2bc136fc04ff189ea7803c070a859",
       "description": "Build and evaluate LADO kits. A supervisor interviews you about your process or starts from an archetype, writes a blueprint that says why each part of the kit exists, an author writes the kit and a critic checks it against a complexity budget and a rubric before release. The flow create takes a kit from interview to tag, improve takes an existing kit from the critic's report to a new tag, and evaluate reports on any kit. The blueprint, the plan and the reports are artifacts you read in LADO's UI.",
       "flows": [
         "create",
         "evaluate",
         "improve"
       ],
-      "lado": ">=0.30",
-      "latest": "v0.8.1",
+      "lado": ">=0.37",
+      "latest": "v0.9.0",
       "mcp": {},
       "skills": [
         "kit-archetypes",
