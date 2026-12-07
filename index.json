@@ -78,13 +78,13 @@
         "reviewer": "Reviews the pull request read-only in rounds of review-loop, local passes and external rounds, keeps the findings ledger and decides when the review has converged.",
         "supervisor": "Leads the session: starts one run of the flow task per tracker task the human names, answers blocked workers, brings the human to the gates and cleans up after a merge."
       },
-      "commit": "9a536a9bd4b17c0f33e18900c04011356d85d173",
+      "commit": "b3444a2538924638e1db098004c5268ec9a65ddf",
       "description": "Day-to-day development of a project whose tasks live in a task tracker, one task per run: an analyst takes the task and designs the change with you as an openspec change, a developer builds it test-first and opens the pull request, a reviewer drives it through local and external review rounds, and on your approval an integrator archives the change inside the pull request and merges it with the tracker routine. You approve the design and the merge. Start it with a tracker kit that gives the roles the skill tracker.",
       "flows": [
         "task"
       ],
       "lado": ">=0.42",
-      "latest": "v0.7.0",
+      "latest": "v0.8.0",
       "mcp": {},
       "skills": [
         "engineering-rules",
