@@ -26,18 +26,18 @@
       "address": "https://github.com/ladohq/kit-builder.git",
       "agents": {
         "author": "Writes the files of a LADO kit (kit.yaml, roles, flows, skills, README) from an approved blueprint, and fixes them from the critic's report.",
-        "critic": "Evaluates a LADO kit, read-only, with `lado kits check`, the complexity budget and a 12-criterion rubric, and writes one report with quoted findings for the human.",
+        "critic": "Evaluates a LADO kit, read-only, with `lado kits check`, the complexity budget and a rubric that starts from whether the kit does what the human asked, and writes one report with quoted findings and a plain summary for the human.",
         "supervisor": "Leads a kit-builder session — interviews the human about their process, writes the kit's blueprint, hands the writing to an author and the checking to a critic, and releases the kit."
       },
-      "commit": "731458e5dea2bc136fc04ff189ea7803c070a859",
-      "description": "Build and evaluate LADO kits. A supervisor interviews you about your process or starts from an archetype, writes a blueprint that says why each part of the kit exists, an author writes the kit and a critic checks it against a complexity budget and a rubric before release. The flow create takes a kit from interview to tag, improve takes an existing kit from the critic's report to a new tag, and evaluate reports on any kit. The blueprint, the plan and the reports are artifacts you read in LADO's UI.",
+      "commit": "683eab5f72bfa16e4d08fed61b28daa84caaf7cf",
+      "description": "Build and evaluate LADO kits. A supervisor interviews you about your process or starts from an archetype and writes a blueprint that says why each part of the kit exists, an author writes the kit and a critic checks that it does what you asked; small findings are fixed without you. The flow create takes a kit from interview to tag, improve takes an existing kit from the critic's report to a new tag, and evaluate reports on any kit. At each gate you read a short plain description, not the agents' documents.",
       "flows": [
         "create",
         "evaluate",
         "improve"
       ],
       "lado": ">=0.37",
-      "latest": "v0.9.0",
+      "latest": "v0.10.0",
       "mcp": {},
       "skills": [
         "kit-archetypes",
@@ -78,13 +78,13 @@
         "reviewer": "Reviews the pull request read-only in rounds of review-loop, local passes and external rounds, keeps the findings ledger and decides when the review has converged.",
         "supervisor": "Leads the session: starts one run of the flow task per tracker task the human names, answers blocked workers, brings the human to the gates and cleans up after a merge."
       },
-      "commit": "b3444a2538924638e1db098004c5268ec9a65ddf",
+      "commit": "80a208287e8396cbdcf82da8f77fb63c0c44ef74",
       "description": "Day-to-day development of a project whose tasks live in a task tracker, one task per run: an analyst takes the task and designs the change with you as an openspec change, a developer builds it test-first and opens the pull request, a reviewer drives it through local and external review rounds, and on your approval an integrator archives the change inside the pull request and merges it with the tracker routine. You approve the design and the merge. Start it with a tracker kit that gives the roles the skill tracker.",
       "flows": [
         "task"
       ],
       "lado": ">=0.42",
-      "latest": "v0.8.0",
+      "latest": "v0.9.0",
       "mcp": {},
       "skills": [
         "engineering-rules",
